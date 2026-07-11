@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+bin/
+obj/
+.vs/
+*.user
+.DS_Store
